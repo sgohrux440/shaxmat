@@ -1,0 +1,82 @@
+.hub{
+    height: 800px;
+    width: 800px;
+    border: 50px solid black;
+    margin: 20px auto;
+    background-color: white;    
+    position: relative;
+}
+
+.banan {
+    display: flex;  
+}
+
+.cell {
+    width: 100px;
+    height: 100px;
+}
+
+.banan:nth-child(odd) .cell:nth-child(odd) {
+    background-color: black;
+}
+.banan:nth-child(odd) .cell:nth-child(even) {
+    background-color: white;
+}
+
+.banan:nth-child(even) .cell:nth-child(odd) {
+    background-color: white;
+}
+.banan:nth-child(even) .cell:nth-child(even) {
+    background-color: black;
+}
+
+.raqam{
+    display: flex;
+    flex-direction: column;
+    font-weight: 900;
+    font-size: xx-large;
+    font-family: Arial, Helvetica, sans-serif;
+    position: absolute;
+    right: 820px;
+    color: white;
+    
+}
+span{
+    margin: 30px 0;
+}
+.yt{
+    display: flex;
+    text-align: center;
+    font-weight: 900;
+    font-size: xx-large;
+    letter-spacing: 80px;
+    margin-left: 40px;
+    bottom: 770px;
+    font-family: Arial, Helvetica, sans-serif;
+    position: absolute;
+color: white;
+}
+.raqam1{
+    display: flex;
+    flex-direction: column;
+    font-weight: 900;
+    font-size: xx-large;
+    font-family: Arial, Helvetica, sans-serif;
+    position: absolute;
+    margin-left: 815px;
+    color: white;
+}
+.raqam2{
+    display: flex;
+    margin-top: 770px;
+    font-weight: 900;
+    font-size: xx-large;
+    font-family: Arial, Helvetica, sans-serif;
+    position: absolute;
+    margin-left: 20px;
+   color: white;
+    letter-spacing: 80px;
+   
+    
+    
+}
